@@ -1,6 +1,5 @@
 # Expense_Tracker
-Simple app to track personal expenses.
-
+A personal finance management application designed to track expenses and demonstrate practical software development and problem-solving skills.
 ## functionalrequirements
 1. add an expense
 2. view all expense.
